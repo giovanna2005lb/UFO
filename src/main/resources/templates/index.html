@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    >
+    <title>UFO</title>
+</head>
+<body>
+<div class="pl-4 pt-2">
+    <h1 class="title">UFOS</h1>
+    <h2 class="subtitle">Aqui você encontra os UFOs já registrados no banco de dados.</h2>
+    <table class="table">
+        <thead>
+        <tr>
+            <th>Location</th>
+            <th>Date and Time</th>
+            <th>Color</th>
+            <th>Shape</th>
+            <th>Quantity</th>
+        </tr>
+        <tbody>
+        <tr th:each="ufo : ${ufos}">
+            <td th:text="${ufo.location}"></td>
+            <td th:text="${ufo.dateTime}"></td>
+            <td th:text="${ufo.color}"></td>
+            <td th:text="${ufo.shape}"></td>
+            <td th:text="${ufo.quantity}"></td>
+        </tr>
+        </tbody>
+        </thead>
+    </table>
+    <button class="button is-normal"><a href="/ufo/form">Novo</a></button>
+
+</div>
+</body>
+</html>

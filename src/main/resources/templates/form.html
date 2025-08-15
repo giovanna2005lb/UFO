@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    >
+    <title>UFO Registro</title>
+</head>
+<body>
+<form method="post" class="pl-4 pt-2 pr-4">
+    <div class="field">
+        <label class="label">Location</label>
+        <div class="control">
+            <input name="location" class="input" type="text" placeholder="Text input">
+        </div>
+    </div>
+    <div class="field">
+        <label class="label">Date Time</label>
+        <div class="control">
+            <input name="dateTime" class="input" type="datetime-local" placeholder="Text input">
+        </div>
+    </div>
+    <div class="field">
+        <label class="label">Color</label>
+        <div class="control">
+            <input name="color" class="input" type="text" placeholder="Text input">
+        </div>
+    </div>
+    <div class="field">
+        <label class="label">Quantity</label>
+        <div class="control">
+            <input name="quantity" class="input" type="number" placeholder="Text input">
+        </div>
+    </div>
+    <div class="field">
+        <label class="label">Shape</label>
+        <div class="control">
+            <div class="select is-rounded">
+                <select name="shape">
+                    <option>DISC</option>
+                    <option>SPHERE</option>
+                    <option>TRIANGLE</option>
+                    <option>OTHER</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    <div class="control">
+        <button class="button is-link">Enviar</button>
+    </div>
+</form>
+</body>
+</html>
